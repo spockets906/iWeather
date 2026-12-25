@@ -13,11 +13,11 @@
 
 | 晴天 | 雨天 | 多云 |
 | --- | --- | --- |
-| ![晴天](docs/screenshots/clear-day.png) | ![雨天](docs/screenshots/rain-day.png) | ![多云](docs/screenshots/partly-cloudy-day.png) |
+| ![晴天](docs/screenshots/01-clear-day.png) | ![雨天](docs/screenshots/02-rain.png) | ![多云](docs/screenshots/03-partly-cloudy.png) |
 
 | 阴天 | 雷雨 | 夜间晴天 |
 | --- | --- | --- |
-| ![阴天](docs/screenshots/overcast-day.png) | ![雷雨](docs/screenshots/thunderstorm.png) | ![夜间晴天](docs/screenshots/clear-night.png) |
+| ![阴天](docs/screenshots/04-overcast.png) | ![雷雨](docs/screenshots/05-thunderstorm.png) | ![夜间晴天](docs/screenshots/06-clear-night.png) |
 
 ## 构建与运行
 
