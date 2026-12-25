@@ -11,9 +11,13 @@
 
 ## 截图
 
-| 多云 | 降雨 | 降雪 | 夜晚 |
-| --- | --- | --- | --- |
-| ![多云](docs/screenshots/partly-cloudy-day.png) | ![降雨](docs/screenshots/rain-day.png) | ![降雪](docs/screenshots/snow-day.png) | ![夜晚](docs/screenshots/night-stars.png) |
+| 晴天 | 雨天 | 多云 |
+| --- | --- | --- |
+| ![晴天](docs/screenshots/clear-day.png) | ![雨天](docs/screenshots/rain-day.png) | ![多云](docs/screenshots/partly-cloudy-day.png) |
+
+| 阴天 | 雷雨 | 夜间晴天 |
+| --- | --- | --- |
+| ![阴天](docs/screenshots/overcast-day.png) | ![雷雨](docs/screenshots/thunderstorm.png) | ![夜间晴天](docs/screenshots/clear-night.png) |
 
 ## 构建与运行
 
